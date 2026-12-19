@@ -72,15 +72,4 @@ The SQLite database (`job_portal.db`) is created automatically on first run.
    of required skills you already have. Jobs are sorted best-match first, and
    you can filter by platform.
 
-## Going further (ideas)
 
-- Swap `data/jobs.json` for real integrations: LinkedIn Jobs API, Indeed
-  Publisher API, Naukri/Glassdoor scraping via a scheduled ETL job that
-  writes into the same `jobs` schema (id, title, company, location, platform,
-  url, skills, description).
-- Move skill extraction to an NLP model (spaCy NER / an LLM) for more
-  accurate, non-keyword-based skill inference.
-- Add pagination, saved/bookmarked jobs, and email alerts for new matches.
-- Replace SQLite with PostgreSQL and add Flask-Migrate for schema changes.
-- Add resume "strength" scoring/feedback tips per job (which skills to learn
-  next to raise your match score).
